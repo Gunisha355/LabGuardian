@@ -1,0 +1,15 @@
+If CubeMX regeneration removes App integration, add only these pieces.
+
+1) In Core/Src/main.c, inside USER CODE BEGIN Includes:
+
+#include "app.h"
+
+2) After all MX_* peripheral init calls and before osKernelInitialize():
+
+App_Hardware_Init();
+
+3) After MX_FREERTOS_Init() and before osKernelStart():
+
+App_RTOS_Init();
+
+Nothing else in generated files needs to be manually edited.

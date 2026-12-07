@@ -1,0 +1,18 @@
+# STM32CubeIDE build output and local settings
+Debug/
+Release/
+.settings/
+*.launch
+*.o
+*.d
+*.su
+*.elf
+*.map
+*.list
+*.bin
+*.hex
+
+# Python
+__pycache__/
+*.pyc
+recorded_data.csv
